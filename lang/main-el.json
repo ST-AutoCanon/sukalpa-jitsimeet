@@ -26,7 +26,7 @@
         "sipAddresses": "διευθύνσεις sip",
         "telephone": "Τηλέφωνο: {{number}}",
         "title": "Προσκαλέστε άτομα σε αυτή τη συνάντηση",
-        "yahooEmail": "Yahoo Email"
+        "yahooEmail": "Zoho Email"
     },
     "audioDevices": {
         "bluetooth": "Bluetooth",
@@ -453,7 +453,7 @@
         "answer": "Απάντηση",
         "audioCallTitle": "Εισερχόμενη κλήση",
         "decline": "Απόρριψη",
-        "productLabel": "από το Jitsi Meet",
+        "productLabel": "από το STS MEET",
         "videoCallTitle": "Εισερχόμενη βιντεοκλήση"
     },
     "info": {
@@ -695,7 +695,7 @@
         "noiseSuppressionDesktopAudioDescription": "Η εξάλειψη του θορύβου δε μπορεί να ενεργοποιηθεί ενώ μοιράζεστε τον ήχο του συστήματος, παρακαλώ απενεργοποιήστε το και δοκιμάστε ξανά.",
         "noiseSuppressionFailedTitle": "Αποτυχία στην ενεργοποίηση της εξάλειψης θορύβου",
         "noiseSuppressionStereoDescription": "Δεν υποστηρίζεται ακόμα η καταστολή θορύβου για στερεοφωνικό ήχο.",
-        "oldElectronClientDescription1": "Φαίνεται να χρησιμοποιείτε μια παλιά έκδοση του Jitsi Meet με γνωστά θέματα ευπάθειας ασφαλείας. Παρακαλώ βεβαιωθείτε ότι έχετε την ενημερωμένη έκδοση για ",
+        "oldElectronClientDescription1": "Φαίνεται να χρησιμοποιείτε μια παλιά έκδοση του STS MEET με γνωστά θέματα ευπάθειας ασφαλείας. Παρακαλώ βεβαιωθείτε ότι έχετε την ενημερωμένη έκδοση για ",
         "oldElectronClientDescription2": "τελευταία έκδοση",
         "oldElectronClientDescription3": " τώρα!",
         "participantWantsToJoin": "Θέλει να συμμετέχει στη σύσκεψη",
@@ -1330,14 +1330,14 @@
         "go": "ΠΑΜΕ",
         "goSmall": "ΠΑΜΕ",
         "headerSubtitle": "Ασφαλείς και υψηλής ποιότητας συσκέψεις",
-        "headerTitle": "Jitsi Meet",
+        "headerTitle": "STS MEET",
         "info": "Πληροφορίες Κλήσης",
         "jitsiOnMobile": "Jitsi στο κινητό – κατεβάστε τις εφαρμογές και ξεκινήστε μια σύσκεψη από παντού",
         "join": "ΔΗΜΙΟΥΡΓΙΑ / ΕΙΣΟΔΟΣ",
         "logo": {
             "calendar": "Λογότυπο ημερολογίου",
             "googleLogo": "Λογότυπο Google",
-            "logoDeepLinking": "Λογότυπο Jitsi meet",
+            "logoDeepLinking": "Λογότυπο STS MEET",
             "microsoftLogo": "Λογότυπο Microsoft",
             "policyLogo": "Λογότυπο πολιτικής"
         },

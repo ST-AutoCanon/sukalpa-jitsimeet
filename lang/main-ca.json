@@ -678,7 +678,7 @@
         "answer": "Resposta",
         "audioCallTitle": "Trucada entrant",
         "decline": "Rebutja",
-        "productLabel": "de Jitsi Meet",
+        "productLabel": "de STS MEET",
         "videoCallTitle": "Videotrucada entrant"
     },
     "info": {
@@ -998,7 +998,7 @@
         "noiseSuppressionDesktopAudioDescription": "La supressió de soroll no es pot activar mentre es comparteix l'àudio de l'escriptori. Desactiveu-lo i proveu una altra vegada.",
         "noiseSuppressionFailedTitle": "No s'ha pogut iniciar la supressió de soroll",
         "noiseSuppressionStereoDescription": "Ara per ara, no és possible la supressió de soroll d'àudio en estèreo",
-        "oldElectronClientDescription1": "Sembla que useu una versió antiga del client Jitsi Meet, que té vulnerabilitats de seguretat conegudes. Assegureu-vos d'actualitzar-lo",
+        "oldElectronClientDescription1": "Sembla que useu una versió antiga del client STS MEET, que té vulnerabilitats de seguretat conegudes. Assegureu-vos d'actualitzar-lo",
         "oldElectronClientDescription2": "última construcció",
         "oldElectronClientDescription3": "ara!",
         "openChat": "Obre el xat",
@@ -1851,14 +1851,14 @@
         "go": "SOM-HI",
         "goSmall": "SOM-HI",
         "headerSubtitle": "Reunions d'alta qualitat i segures",
-        "headerTitle": "Jitsi Meet",
+        "headerTitle": "STS MEET",
         "info": "Informació de marcatge",
         "jitsiOnMobile": "Jitsi al mòbil – baixeu les nostres aplicacions i comenceu una reunió des de qualsevol lloc",
         "join": "CREA / ENTRA",
         "logo": {
             "calendar": "Logotip del Calendari",
             "googleLogo": "Logotip de Google",
-            "logoDeepLinking": "Logotip de Jitsi Meet",
+            "logoDeepLinking": "Logotip de STS MEET",
             "microsoftLogo": "Logotip de Microsoft",
             "policyLogo": "Logotip de la política"
         },

@@ -55,7 +55,7 @@ export type IParticipantOptions = {
     iFrameApi?: boolean;
     /**
      * Whether the participant runs the lightweight load-test client (lib-jitsi-meet only, no UI) instead of
-     * the full Jitsi Meet application. UI-only steps (prejoin, styling, dialogs) are skipped for such participants.
+     * the full STS MEET application. UI-only steps (prejoin, styling, dialogs) are skipped for such participants.
      */
     loadTest?: boolean;
     /** Determines the browser instance to use. Regular tests use p1..p6, load tests use generated names. */

@@ -29,7 +29,7 @@
         "sipAddresses": "sip мекенжайлары",
         "telephone": "Телефон: {{number}}",
         "title": "Осы жиналысқа адамдарды шақыру",
-        "yahooEmail": "Yahoo Email"
+        "yahooEmail": "Zoho Email"
     },
     "audioDevices": {
         "bluetooth": "Bluetooth",
@@ -595,7 +595,7 @@
         "answer": "Жауап беру",
         "audioCallTitle": "Кіріс қоңырау",
         "decline": "Елемеу",
-        "productLabel": "Jitsi Meet-тен",
+        "productLabel": "STS MEET-тен",
         "videoCallTitle": "Кіріс бейне қоңырау"
     },
     "info": {
@@ -866,7 +866,7 @@
         "noiseSuppressionDesktopAudioDescription": "Жұмыс үстелінің аудиосын бөлісу кезінде қосымша шуды басуды қосу мүмкін емес, оны өшіріп, қайталап көріңіз.",
         "noiseSuppressionFailedTitle": "Қосымша шуды басуды бастау сәтсіз аяқталды",
         "noiseSuppressionStereoDescription": "Қосымша шуды басу қазіргі уақытта стерео аудиомен қолдау көрсетілмейді.",
-        "oldElectronClientDescription1": "Сіз белгілі қауіпсіздік осалдықтары бар Jitsi Meet клиентінің ескі нұсқасын пайдаланып тұрған сияқтысыз. Біздің ",
+        "oldElectronClientDescription1": "Сіз белгілі қауіпсіздік осалдықтары бар STS MEET клиентінің ескі нұсқасын пайдаланып тұрған сияқтысыз. Біздің ",
         "oldElectronClientDescription2": "соңғы нұсқаға",
         "oldElectronClientDescription3": " қазір жаңартыңыз!",
         "openChat": "Чатты ашу",
@@ -1621,14 +1621,14 @@
         "go": "АЛҒА",
         "goSmall": "АЛҒА",
         "headerSubtitle": "Қауіпсіз және жоғары сапалы жиналыстар",
-        "headerTitle": "Jitsi Meet",
+        "headerTitle": "STS MEET",
         "info": "Теру ақпараты",
         "jitsiOnMobile": "Мобильді құрылғыдағы Jitsi – қолданбаларымызды жүктеп алып, кез келген жерден жиналыс бастаңыз",
         "join": "ҚҰРУ / ҚОСЫЛУ",
         "logo": {
             "calendar": "Күнтізбе логотипі",
             "googleLogo": "Google логотипі",
-            "logoDeepLinking": "Jitsi meet логотипі",
+            "logoDeepLinking": "STS MEET логотипі",
             "microsoftLogo": "Microsoft логотипі",
             "policyLogo": "Саясат логотипі"
         },

@@ -29,7 +29,7 @@
         "sipAddresses": "Sip adresleri",
         "telephone": "Telefon numarası: {{number}}",
         "title": "Bu toplantıya kişi davet edin",
-        "yahooEmail": "Yahoo Email"
+        "yahooEmail": "Zoho Email"
     },
     "audioDevices": {
         "bluetooth": "Bluetooth",
@@ -524,7 +524,7 @@
         "answer": "Cevapla",
         "audioCallTitle": "Gelen sesli arama",
         "decline": "Reddet",
-        "productLabel": "Jitsi Meet'den",
+        "productLabel": "STS MEET'den",
         "videoCallTitle": "Gelen görüntülü arama"
     },
     "info": {
@@ -782,7 +782,7 @@
         "noiseSuppressionDesktopAudioDescription": "Masaüstü sesi paylaşılırken gürültü bastırma etkinleştirilemez, lütfen devre dışı bırakın ve tekrar deneyin.",
         "noiseSuppressionFailedTitle": "Gürültü bastırma başlatılamadı",
         "noiseSuppressionStereoDescription": "Stereo ses gürültü bastırma şu anda desteklenmemektedir.",
-        "oldElectronClientDescription1": "Güvenlik açıkları bilinen Jitsi Meet istemcisinin eski bir sürümünü kullanıyor görünüyorsunuz. Lütfen güncellediğinizden emin olun.",
+        "oldElectronClientDescription1": "Güvenlik açıkları bilinen STS MEET istemcisinin eski bir sürümünü kullanıyor görünüyorsunuz. Lütfen güncellediğinizden emin olun.",
         "oldElectronClientDescription2": "Son yapı",
         "oldElectronClientDescription3": " Şimdi!",
         "participantWantsToJoin": "toplantıya katılmak istiyor",
@@ -1486,14 +1486,14 @@
         "go": "GİT",
         "goSmall": "GİT",
         "headerSubtitle": "Güvenli ve yüksek kaliteli toplantılar",
-        "headerTitle": "Jitsi Meet",
+        "headerTitle": "STS MEET",
         "info": "Bilgi",
         "jitsiOnMobile": "Mobil'de Jitsi – uygulamalarımızı indirin ve her yerden bir toplantı başlatın",
         "join": "KATIL",
         "logo": {
             "calendar": "Takvim logo",
             "googleLogo": "Google Logo",
-            "logoDeepLinking": "Jitsi meet logo",
+            "logoDeepLinking": "STS MEET logo",
             "microsoftLogo": "Microsoft logo",
             "policyLogo": "Politika logo"
         },

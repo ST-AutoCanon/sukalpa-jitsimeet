@@ -681,7 +681,7 @@
         "answer": "Cavab ver",
         "audioCallTitle": "Gələn zəng",
         "decline": "Rədd et",
-        "productLabel": "Jitsi Meet vasitəsilə",
+        "productLabel": "STS MEET vasitəsilə",
         "videoCallTitle": "Gələn görüntülü zəng"
     },
     "info": {
@@ -1083,7 +1083,7 @@
         "noiseSuppressionDesktopAudioDescription": "Masaüstü səsini paylaşarkən əlavə küyün batırılması aktivləşdirilə bilməz, zəhmət olmasa onu söndürün və yenidən cəhd edin.",
         "noiseSuppressionFailedTitle": "Əlavə küyün batırılmasını başlatmaq mümkün olmadı",
         "noiseSuppressionStereoDescription": "Əlavə küyün batırılması hazırda stereo səs ilə dəstəklənmir.",
-        "oldElectronClientDescription1": "Məlum təhlükəsizlik zəiflikləri olan Jitsi Meet tətbiqinin köhnə versiyasından istifadə etdiyiniz görünür. Zəhmət olmasa bizim ",
+        "oldElectronClientDescription1": "Məlum təhlükəsizlik zəiflikləri olan STS MEET tətbiqinin köhnə versiyasından istifadə etdiyiniz görünür. Zəhmət olmasa bizim ",
         "oldElectronClientDescription2": "ən son versiyamıza",
         "oldElectronClientDescription3": " yenilədiyinizdən əmin olun!",
         "openChat": "Söhbəti aç",
@@ -1952,14 +1952,14 @@
         "go": "GETDİK",
         "goSmall": "GETDİK",
         "headerSubtitle": "Təhlükəsiz və yüksək keyfiyyətli görüşlər",
-        "headerTitle": "Jitsi Meet",
+        "headerTitle": "STS MEET",
         "info": "Telefonla qoşulma məlumatı",
         "jitsiOnMobile": "Mobil cihazda Jitsi – tətbiqlərimizi yükləyin və istənilən yerdən görüş başladın",
         "join": "YARAT / QOŞUL",
         "logo": {
             "calendar": "Təqvim loqosu",
             "googleLogo": "Google Loqosu",
-            "logoDeepLinking": "Jitsi meet loqosu",
+            "logoDeepLinking": "STS MEET loqosu",
             "microsoftLogo": "Microsoft loqosu",
             "policyLogo": "Siyasət loqosu"
         },

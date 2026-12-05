@@ -455,7 +455,7 @@
         "answer": "Відповісти",
         "audioCallTitle": "Вхідний дзвінок",
         "decline": "Відхилити",
-        "productLabel": "із Jitsi Meet",
+        "productLabel": "із STS MEET",
         "videoCallTitle": "Вхідний відеодзвінок"
     },
     "info": {
@@ -703,7 +703,7 @@
         "noiseSuppressionDesktopAudioDescription": "Придушення шуму не можна ввімкнути під час обміну аудіо. Вимкніть його та повторіть спробу.",
         "noiseSuppressionFailedTitle": "Не вдалося ввімкнути придушення шуму",
         "noiseSuppressionStereoDescription": "Придушення шуму у форматі стерео наразі не підтримується.",
-        "oldElectronClientDescription1": "Ви використовуєте стару версію клієнта Jitsi Meet, яка має відомі вразливості безпеки. Переконайтеся, що ви оновили до нашої ",
+        "oldElectronClientDescription1": "Ви використовуєте стару версію клієнта STS MEET, яка має відомі вразливості безпеки. Переконайтеся, що ви оновили до нашої ",
         "oldElectronClientDescription2": "останньої версії",
         "oldElectronClientDescription3": " на поточний час!",
         "participantWantsToJoin": "Хоче приєднатися до зустрічі",
@@ -1341,14 +1341,14 @@
         "go": "Гаразд",
         "goSmall": "Гаразд",
         "headerSubtitle": "Захищений та якісний відеозв'язок",
-        "headerTitle": "Jitsi Meet",
+        "headerTitle": "STS MEET",
         "info": "Телефонний зв'язок",
         "jitsiOnMobile": "Jitsi на мобільному пристрої – завантажуйте наші застосунки та починайте зустрічі, де б ви не були",
         "join": "Створити або приєднатися",
         "logo": {
             "calendar": "Логотип Календаря",
             "googleLogo": "Логотип Google",
-            "logoDeepLinking": "Логотип Jitsi Meet",
+            "logoDeepLinking": "Логотип STS MEET",
             "microsoftLogo": "Логотип Microsoft",
             "policyLogo": "Логотип політики"
         },

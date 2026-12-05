@@ -668,7 +668,7 @@
         "answer": "Contestar",
         "audioCallTitle": "Llamada entrante",
         "decline": "Ignorar",
-        "productLabel": "de Jitsi Meet",
+        "productLabel": "de STS MEET",
         "videoCallTitle": "Videollamada entrante"
     },
     "info": {
@@ -965,7 +965,7 @@
         "noiseSuppressionDesktopAudioDescription": "La supresión de ruido adicional no se puede activar mientras comparte el audio del escritorio; por favor, desactívelo y vuelva a intentarlo.",
         "noiseSuppressionFailedTitle": "Error al activar la supresión de ruido",
         "noiseSuppressionStereoDescription": "La supresión de ruido adicional no es compatible actualmente con el audio estéreo.",
-        "oldElectronClientDescription1": "Está usando una versión vieja de la aplicación de Jitsi Meet que tiene problemas de seguridad. ¡Por favor, actualice a la ",
+        "oldElectronClientDescription1": "Está usando una versión vieja de la aplicación de STS MEET que tiene problemas de seguridad. ¡Por favor, actualice a la ",
         "oldElectronClientDescription2": "versión más reciente",
         "oldElectronClientDescription3": " YA!",
         "openChat": "Abrir chat",
@@ -1783,7 +1783,7 @@
         "go": "IR",
         "goSmall": "IR",
         "headerSubtitle": "Reuniones seguras y de alta calidad",
-        "headerTitle": "Jitsi Meet",
+        "headerTitle": "STS MEET",
         "info": "Información",
         "jitsiOnMobile": "Jitsi en el móvil: descargue nuestras aplicaciones e inicie una reunión desde cualquier lugar",
         "join": "CREAR / UNIRSE",

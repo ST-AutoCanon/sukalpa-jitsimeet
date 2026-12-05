@@ -12,7 +12,7 @@ import {
     IconEnvelope,
     IconGoogle,
     IconOffice365,
-    IconYahoo
+    IconZoho
 } from '../../../../base/icons/svg';
 import Tooltip from '../../../../base/tooltip/components/Tooltip';
 import { copyText } from '../../../../base/util/copyText.web';
@@ -147,9 +147,9 @@ function InviteByEmailSection({ inviteSubject, inviteText, inviteTextiOS, t }: I
                 url: `https://outlook.office.com/mail/deeplink/compose?subject=${encodedInviteSubject}&body=${encodedInviteText}`
             },
             {
-                icon: IconYahoo,
-                tooltipKey: 'addPeople.yahooEmail',
-                url: `https://compose.mail.yahoo.com/?To=&Subj=${encodedInviteSubject}&Body=${encodedInviteText}`
+                icon: IconZoho,
+                tooltipKey: 'addPeople.zohoEmail',
+                url: `https://mail.zoho.com/zm/#compose?to=&subject=${encodedInviteSubject}&body=${encodedInviteText}`
             }
         ];
 

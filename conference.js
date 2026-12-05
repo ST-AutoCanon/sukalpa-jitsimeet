@@ -2424,7 +2424,7 @@ export default {
      *
      * Direct-cast is the successor to the {@code ProxyConnectionService} path above: a
      * remote sharer (e.g. a laptop) opens a PLAIN RTCPeerConnection straight to this
-     * Jitsi Meet instance and adds its screen — and optionally system audio — tracks.
+     * STS MEET instance and adds its screen — and optionally system audio — tracks.
      * {@link ExternalShareReceiver} terminates that peer connection here and Jitsi moves
      * the received track(s) into the conference as the local screenshare. No
      * ProxyConnectionService, no Jingle, no XMPP/Strophe JIDs, and audio comes along for

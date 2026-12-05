@@ -1,4 +1,4 @@
-/* Jitsi Meet app main entrypoint. */
+/* STS MEET app main entrypoint. */
 
 // Re-export jQuery
 // FIXME: Remove this requirement from torture tests.

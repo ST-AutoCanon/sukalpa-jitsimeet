@@ -106,7 +106,7 @@ export interface IMalleusConfig {
     /** Whether receivers run in lite mode (config.flags.runInLiteMode). */
     useLiteMode: boolean;
 
-    /** Whether to use the lightweight load-test client instead of the full Jitsi Meet application. */
+    /** Whether to use the lightweight load-test client instead of the full STS MEET application. */
     useLoadTest: boolean;
 
     /** Whether to request typed grid nodes (nodename:applicationName malleusSender / malleusReceiver). */

@@ -678,7 +678,7 @@
         "answer": "Beantwoorden",
         "audioCallTitle": "Inkomende oproep",
         "decline": "Negeren",
-        "productLabel": "vanuit Jitsi Meet",
+        "productLabel": "vanuit STS MEET",
         "videoCallTitle": "Inkomende video-oproep"
     },
     "info": {
@@ -990,7 +990,7 @@
         "noiseSuppressionDesktopAudioDescription": "Extra ruisonderdrukking kan niet worden ingeschakeld tijdens het delen van desktopaudio. Schakel dit uit en probeer het opnieuw.",
         "noiseSuppressionFailedTitle": "Kan geen extra ruisonderdrukking starten",
         "noiseSuppressionStereoDescription": "Extra ruisonderdrukking wordt momenteel niet ondersteund met stereo-audio.",
-        "oldElectronClientDescription1": "Het lijkt erop dat u een oude versie van Jitsi Meet gebruikt, waarvan beveiligingskwetsbaarheden bekend zijn. Zorg ervoor dat u nu bijwerkt naar de ",
+        "oldElectronClientDescription1": "Het lijkt erop dat u een oude versie van STS MEET gebruikt, waarvan beveiligingskwetsbaarheden bekend zijn. Zorg ervoor dat u nu bijwerkt naar de ",
         "oldElectronClientDescription2": "nieuwste versie",
         "oldElectronClientDescription3": "!",
         "openChat": "Chat openen",
@@ -1843,14 +1843,14 @@
         "go": "GAAN",
         "goSmall": "GAAN",
         "headerSubtitle": "Veilige vergaderingen van hoge kwaliteit",
-        "headerTitle": "Jitsi Meet",
+        "headerTitle": "STS MEET",
         "info": "Informatie",
         "jitsiOnMobile": "Jitsi op de mobiele telefoon - download onze apps en start overal een vergadering",
         "join": "AANMAKEN / DEELNEMEN",
         "logo": {
             "calendar": "Agenda logo",
             "googleLogo": "Google logo",
-            "logoDeepLinking": "Jitsi meet logo",
+            "logoDeepLinking": "STS MEET logo",
             "microsoftLogo": "Microsoft logo",
             "policyLogo": "Policy logo"
         },

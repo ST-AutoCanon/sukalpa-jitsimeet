@@ -604,7 +604,7 @@
         "answer": "Rispondi",
         "audioCallTitle": "Chiamata in arrivo",
         "decline": "Respingi",
-        "productLabel": "da Jitsi Meet",
+        "productLabel": "da STS MEET",
         "videoCallTitle": "Videochiamata in arrivo"
     },
     "info": {
@@ -877,7 +877,7 @@
         "noiseSuppressionDesktopAudioDescription": "La cancellazione del rumore non può essere attivata durante la condivisione dell'audio del desktop, disabilitala e riprova.",
         "noiseSuppressionFailedTitle": "Avvio della cancellazione del rumore non riuscito",
         "noiseSuppressionStereoDescription": "La cancellazione del rumore con l'audio stereo non è attualmente supportata.",
-        "oldElectronClientDescription1": "Sembra che tu stia usando una versione obsoleta del client Jitsi Meet, che ha vulnerabilità note. Assicurati di aggiornarlo alla nostra ",
+        "oldElectronClientDescription1": "Sembra che tu stia usando una versione obsoleta del client STS MEET, che ha vulnerabilità note. Assicurati di aggiornarlo alla nostra ",
         "oldElectronClientDescription2": "ultima versione",
         "oldElectronClientDescription3": " ora!",
         "openChat": "Apri chat",
@@ -1645,14 +1645,14 @@
         "go": "VAI",
         "goSmall": "VAI",
         "headerSubtitle": "Riunioni sicure e di alta qualità",
-        "headerTitle": "Jitsi Meet",
+        "headerTitle": "STS MEET",
         "info": "Informazioni chiamata",
         "jitsiOnMobile": "Jitsi su mobile – scarica le nostre applicazioni e dai inizio ad una riunione dovunque tu sia",
         "join": "CREA/UNISCITI",
         "logo": {
             "calendar": "Logo calendario",
             "googleLogo": "Logo Google",
-            "logoDeepLinking": "Logo Jitsi meet",
+            "logoDeepLinking": "Logo STS MEET",
             "microsoftLogo": "Logo Microsoft",
             "policyLogo": "Logo politica"
         },

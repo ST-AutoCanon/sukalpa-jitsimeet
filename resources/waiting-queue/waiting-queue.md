@@ -1,6 +1,6 @@
 # Waiting queue
 
-Visitors queue service is used for managing the visitors queue for Jitsi Meet meetings by keeping visitors websocket connections opened and when a moderator opens the meeting, the visitors are notified and allowed to join the meeting.
+Visitors queue service is used for managing the visitors queue for STS MEET meetings by keeping visitors websocket connections opened and when a moderator opens the meeting, the visitors are notified and allowed to join the meeting.
 The moderators should be able to see the visitors count.
 
 ## Authentication

@@ -8,7 +8,7 @@ const logger = Logger.getLogger('modules/screenshare-cast/ExternalShareReceiver'
  * ExternalShareReceiver — direct-cast wireless screenshare, RECEIVER side.
  *
  * A remote sharer (e.g. a laptop) opens a PLAIN RTCPeerConnection straight to THIS
- * Jitsi Meet instance and adds its screen — and, optionally, system audio — tracks.
+ * STS MEET instance and adds its screen — and, optionally, system audio — tracks.
  * We terminate that peer connection here, take the track(s) off `pc.ontrack`, wrap
  * them as JitsiLocalTracks via the public
  * {@code JitsiMeetJS.createLocalTracksFromMediaStreams}, and hand them to the
@@ -16,7 +16,7 @@ const logger = Logger.getLogger('modules/screenshare-cast/ExternalShareReceiver'
  * Jingle, no XMPP/Strophe JIDs.
  *
  * This replaces the brittle ProxyConnectionService path. The shape — terminate the
- * peer connection at the TV's Jitsi Meet and let Jitsi move the tracks from this
+ * peer connection at the TV's STS MEET and let Jitsi move the tracks from this
  * "proxy" PC into the conference PC — is exactly what Spot's screenshare always did,
  * minus the Jingle/XMPP plumbing that made it Chromium-only and audio-less. Built on a
  * vanilla RTCPeerConnection so screenshare audio rides along for free and Firefox/Safari

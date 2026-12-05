@@ -599,7 +599,7 @@
         "answer": "Vastaus",
         "audioCallTitle": "Saapuva puhelu",
         "decline": "Hylkää",
-        "productLabel": "Jitsi Meetistä",
+        "productLabel": "STS MEETistä",
         "videoCallTitle": "Saapuva videopuhelu"
     },
     "info": {
@@ -870,7 +870,7 @@
         "noiseSuppressionDesktopAudioDescription": "Lisäkohinanvaimennusta ei voi ottaa käyttöön, kun jaat työpöydän ääntä. Poista se käytöstä ja yritä uudelleen.",
         "noiseSuppressionFailedTitle": "Lisäkohinanvaimennuksen käynnistäminen epäonnistui",
         "noiseSuppressionStereoDescription": "Lisäkohinanvaimennusta ei tällä hetkellä tueta stereoäänen kanssa.",
-        "oldElectronClientDescription1": "Näyttää siltä, että käytät vanhaa versiota Jitsi Meet -asiakkaasta, jossa on tunnettuja tietoturvaongelmia. Varmista, että päivität ",
+        "oldElectronClientDescription1": "Näyttää siltä, että käytät vanhaa versiota STS MEET -asiakkaasta, jossa on tunnettuja tietoturvaongelmia. Varmista, että päivität ",
         "oldElectronClientDescription2": "uusimpaan versioon",
         "oldElectronClientDescription3": " nyt!",
         "openChat": "Avaa chatti",
@@ -1626,14 +1626,14 @@
         "go": "ALOITA",
         "goSmall": "ALOITA",
         "headerSubtitle": "Turvalliset ja laadukkaat kokoukset",
-        "headerTitle": "Jitsi Meet",
+        "headerTitle": "STS MEET",
         "info": "Tiedot",
         "jitsiOnMobile": "Jitsi mobiilissa – lataa sovelluksemme ja aloita kokous missä tahansa",
         "join": "LIITY",
         "logo": {
             "calendar": "Kalenterin logo",
             "googleLogo": "Googlen logo",
-            "logoDeepLinking": "Jitsi meet -logo",
+            "logoDeepLinking": "STS MEET -logo",
             "microsoftLogo": "Microsoftin logo",
             "policyLogo": "Käytännön logo"
         },

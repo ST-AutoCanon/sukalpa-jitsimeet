@@ -112,7 +112,7 @@ import { default as IconWhiteboard } from './whiteboard.svg';
 import { default as IconWifi1Bar } from './wifi-1.svg';
 import { default as IconWifi2Bars } from './wifi-2.svg';
 import { default as IconWifi3Bars } from './wifi-3.svg';
-import { default as IconYahoo } from './yahoo.svg';
+import { default as IconZoho } from './zoho.svg';
 
 /**
  * Map containing the default icons.
@@ -232,5 +232,5 @@ export const DEFAULT_ICON: Record<string, any> = {
     IconWifi1Bar,
     IconWifi2Bars,
     IconWifi3Bars,
-    IconYahoo
+    IconZoho
 };
